@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink:wght@100..900&display=swap');
+/* defining global variable for font family ......  */
+:root{
+    --main-font: "Bitcount Single Ink", system-ui;}
+*{
+    margin: 0;
+    padding: 0;
+}
+footer{
+    height: 12vh;
+    background-color: black;
+    color: white;
+    font-family: var(--main-font);
+}
+nav ul li{
+    list-style: none;
+
+}
+nav ul li a{
+    text-decoration: none;
+    color: white
+}
+nav ul {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    height: 55px;
+    
+}
+header{
+    background-color: seagreen;
+    height: 55px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-left: 12px;
+}
+.logo{
+    display: flex;
+    align-content: center;
+}
+.container{
+    min-height: calc(100vh - 55px - 12vh);
+}
+nav ul li a:hover{
+    font-style: oblique;
+    color: rgb(234, 200, 200);
+}   
+.search {
+    width: 85vh;
+    border-radius: 5px;
+    text-align: center;
+    
+}
+.btn{
+    margin: 0 12px;
+    border-radius: 2px;
+    cursor: pointer;
+    background-color: rgb(55, 47, 141);
+    color: white;
+}
+.slider{
+    margin: 8px auto;
+    display: flex;
+    justify-content: center;
+}
+.card{
+    max-width: 90vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:color(srgb 0.89 0.91 0.93);
+    overflow: scroll;
+}
+.main-img{
+    height: 70vh;
+    width: 90vw;
+}
+.subhead{
+    margin: 12px auto;
+    width: 90vw;
+}
+.lines{
+    font-family: var(--main-font);
+}
+.txt-center{
+    text-align: center;
+}
+.card-item1{
+    margin: 0px 40px;
+}
+main{
+    margin: 12px 0;
+}
+h1{
+    position: absolute;
+    bottom: 495px;
+    left: 145px;
+    transform: skewX(15deg);
+    transition: h1 1s ease-in-out 1s;
+}
+hr{
+    background-color: rgb(25, 0, 255);
+    width: 25vw;
+    height: 1vh;
+    position: absolute;
+    bottom: 483px;
+    left: 182px;
+}
+.flex-all-center{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
